@@ -1,0 +1,44 @@
+# Fig the Fox
+
+3D animated comedy shorts for their own YouTube channel and TikTok account. Owner: Kieron. Separate from FinShorts, Clive and Leaf to Lion:
+never share their Upload-Post profiles, scripts or state. The engine began as a copy of Clive's.
+
+## The show
+Fig is a street fox who lives under the shed at 10 Downing Street. He talks to the camera like a heist boss planning a job. Each episode
+is one job, one plan and one new way for it to go wrong, and its last line sets up the next. Night episodes are raids; day episodes are
+adventures around central London (Kieron, 31 Dec 2026). The series plan (bins, inside the house, the Baker Street detective, the long way
+home, the palace job) is in `docs/series-plan.md`.
+
+## Rules
+- Kieron asked for the first episode to go out the night it was made (31 Dec 2026). From then on show him each finished episode before
+  it goes out, unless he says otherwise; only then is `"approved"` true in its `script.json`.
+- No real people: the Prime Minister is never named or shown above the knees, the house cat is our own (not the real one), no real royals.
+  No politics: Fig cares about food.
+- No guns or bullets. Security fights back with sprinklers, tennis balls, nets, lasers (advice given to Kieron 31 Dec; ask before changing).
+- The Baker Street detective comes from the original, out-of-copyright stories; copy no film or TV version. Original only everywhere else:
+  nothing from Over the Hedge or any other show (no raccoon, no turtle, none of their names, looks or jokes).
+- Over 61 seconds. First line is 10 words or fewer and states the absurd situation. Short sentences. No swearing. Nothing cruel to Fig.
+- Every episode needs a different situation and a different outcome: YouTube won't pay for repeated or templated ones.
+- Background sound from start to finish (`room` / `rooms` in script.json; `garden` is night outside). Keep it under the voice.
+- Exactly 5 hashtags. `yt_title` has no hashtags. Videos carry the AI label and are not marked "made for kids".
+- This repo is public (free Actions): no keys, emails or private details in files or logs. The Upload-Post key lives only in the repo's
+  Actions secrets.
+- Make episodes on Fable 5.2. Before an episode is shown or posted, look at stills of every shot and one frame a second of the finished
+  video for: things passing through each other, lids and doors moving the way real ones do, props staying where the last shot left them,
+  everything held by something (nothing floats), Fig's face clear of the captions, captions matching the spoken words, and anything the
+  story says happened being visible (Kieron, 31 Dec: "make sure that you see Fig getting the chicken out the bin").
+
+## How it works
+- `episodes/<id>/script.json`: `date` (first day it may go out), lines (`shot`, `who`, `text`, `gap`, `fx`, `hush`, `take`), hook card, caption.
+- `episodes/<id>/shots.js`: one function per shot id; `night` lists the shots lit as night.
+- `engine/stage.js`: Fig (`Fg`), the officer (`Cop`), people, props (bin, barbecue, drumstick), sets (`door10` = the front door, `garden`).
+- `engine/voices.py <id>` records new lines with Chatterbox Turbo from `engine/voices/fig.flac` (a made-up British voice, not a real person);
+  commit the recordings. `engine/sound.py <id>` mixes and sets the timing. `engine/render.js <id>` renders; `... stills 1,5,20` for check frames
+  (`W=540` for bigger ones).
+- GitHub renders slowly, so push the finished `video.mp4` as the only file on a branch `renders/<id>`; workflow `episode` posts that one.
+- Workflow `episode` is run by hand (tick `post`). There are no timers yet: Kieron wants two a day, times still to be chosen.
+
+## Setup
+`npm ci`, `pip install -r requirements.txt`, ffmpeg. Recording needs `requirements-voices.txt` in its own virtual environment.
+Secret `UPLOAD_POST_API_KEY`; variables `UPLOAD_POST_USER` (Fig's own Upload-Post profile), `PLATFORMS` (default `tiktok,youtube`) and
+optionally `POSTING_ENABLED`.

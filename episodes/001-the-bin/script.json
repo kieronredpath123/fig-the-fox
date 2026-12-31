@@ -1,0 +1,245 @@
+{
+ "title": "The bin",
+ "card": [
+  "A FOX LIVES AT",
+  "NUMBER 10"
+ ],
+ "approved": true,
+ "date": "2026-12-31",
+ "yt_title": "A fox lives at 10 Downing Street and tonight he wants the bin",
+ "caption": "first night on the job. the bin never stood a chance",
+ "description": "Fig is a street fox who lives under the shed at Number 10. Tonight's job: the bin. An original animated comedy series, new jobs every day.",
+ "hashtags": [
+  "fox",
+  "animation",
+  "funny",
+  "london",
+  "downingstreet"
+ ],
+ "room": "garden",
+ "highlight": [
+  "downing",
+  "famous",
+  "back",
+  "shed",
+  "powerful",
+  "policeman",
+  "never",
+  "down",
+  "bin",
+  "food",
+  "salmon",
+  "wept",
+  "plan",
+  "lid",
+  "blinks",
+  "practice",
+  "easy",
+  "chicken",
+  "animals",
+  "light",
+  "ornament",
+  "blink",
+  "breathe",
+  "humans",
+  "dinner",
+  "lock",
+  "adorable",
+  "respect",
+  "pie",
+  "questions",
+  "professionals",
+  "potato",
+  "fig"
+ ],
+ "lines": [
+  {
+   "shot": "hook",
+   "who": "fig",
+   "text": "I live at ten Downing Street.",
+   "gap": 0.3
+  },
+  {
+   "shot": "hook",
+   "who": "fig",
+   "text": "The famous door. I use the back.",
+   "gap": 0.3
+  },
+  {
+   "shot": "cop",
+   "who": "fig",
+   "text": "That is the policeman. He guards the door all night.",
+   "gap": 0.2
+  },
+  {
+   "shot": "cop",
+   "who": "fig",
+   "text": "He has never once looked down.",
+   "gap": 0.25
+  },
+  {
+   "shot": "cop",
+   "who": "fig",
+   "text": "I respect that in a man.",
+   "gap": 0.45
+  },
+  {
+   "shot": "under",
+   "who": "fig",
+   "text": "I live under the shed. Nobody in the house knows.",
+   "gap": 0.15
+  },
+  {
+   "shot": "under",
+   "who": "fig",
+   "text": "I am the most powerful fox in Britain.",
+   "gap": 0.35
+  },
+  {
+   "shot": "bin",
+   "who": "fig",
+   "text": "Tonight's job. The bin.",
+   "gap": 0.15
+  },
+  {
+   "shot": "bin",
+   "who": "fig",
+   "text": "This house throws away better food than you eat.",
+   "take": 2,
+   "gap": 0.3
+  },
+  {
+   "shot": "menu",
+   "who": "fig",
+   "text": "Last week, half a salmon. Still warm. I wept.",
+   "gap": 0.35
+  },
+  {
+   "shot": "menu",
+   "who": "fig",
+   "text": "The week before, a whole pie. Untouched. I still have questions.",
+   "gap": 0.35
+  },
+  {
+   "shot": "plan",
+   "who": "fig",
+   "text": "The plan. Jump. Flip the lid. Gone before the policeman blinks.",
+   "gap": 0.3
+  },
+  {
+   "shot": "miss",
+   "who": "fig",
+   "text": "Here we go.",
+   "gap": 0.9,
+   "fx": [
+    [
+     "thud",
+     0.95
+    ]
+   ]
+  },
+  {
+   "shot": "miss",
+   "who": "fig",
+   "text": "That was a practice jump.",
+   "gap": 0.35
+  },
+  {
+   "shot": "miss",
+   "who": "fig",
+   "text": "Even professionals warm up.",
+   "gap": 0.35
+  },
+  {
+   "shot": "lid",
+   "who": "fig",
+   "text": "Easy.",
+   "gap": 0.9,
+   "fx": [
+    [
+     "thud",
+     0.75
+    ],
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "shot": "grab",
+   "who": "fig",
+   "text": "There she is. Come to Fig.",
+   "gap": 1.3,
+   "fx": [
+    [
+     "pop",
+     2.05
+    ]
+   ]
+  },
+  {
+   "shot": "prize",
+   "who": "fig",
+   "text": "One chicken leg. Barely touched. These people are animals.",
+   "gap": 0.4
+  },
+  {
+   "shot": "prize",
+   "who": "fig",
+   "text": "You should see what they do to a roast potato.",
+   "gap": 0.4
+  },
+  {
+   "shot": "light",
+   "who": "fig",
+   "text": "Ah. They have a light.",
+   "gap": 0.4,
+   "hush": true,
+   "fx": [
+    [
+     "ding",
+     0.0
+    ]
+   ]
+  },
+  {
+   "shot": "freeze",
+   "who": "fig",
+   "text": "Nobody move. I am a garden ornament.",
+   "gap": 0.3,
+   "hush": true
+  },
+  {
+   "shot": "freeze",
+   "who": "fig",
+   "text": "Ornaments do not blink. Ornaments do not breathe.",
+   "gap": 0.5,
+   "hush": true
+  },
+  {
+   "shot": "off",
+   "who": "fig",
+   "text": "And the light gives up. Humans always do.",
+   "gap": 0.35,
+   "fx": [
+    [
+     "pop",
+     0.25
+    ]
+   ]
+  },
+  {
+   "shot": "home",
+   "who": "fig",
+   "text": "Dinner is served. Under the shed, obviously.",
+   "gap": 0.3
+  },
+  {
+   "shot": "home",
+   "who": "fig",
+   "text": "Tomorrow they will add a lock. Adorable.",
+   "gap": 0.9
+  }
+ ]
+}
