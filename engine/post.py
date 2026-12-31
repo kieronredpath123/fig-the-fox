@@ -32,7 +32,7 @@ def script(ep):
 
 def wanted():
     """Platforms for this run: PLATFORMS, or only the ones in ONLY when that is set."""
-    names = [p.strip() for p in (os.environ.get("PLATFORMS") or "tiktok,youtube").split(",") if p.strip()]
+    names = [p.strip() for p in (os.environ.get("PLATFORMS") or "youtube").split(",") if p.strip()]
     if not names or set(names) - {"tiktok", "youtube", "instagram"}:
         sys.exit(f"PLATFORMS must be from tiktok, youtube, instagram, not {names}")
     only = os.environ.get("ONLY", "").strip()

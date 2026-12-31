@@ -31,14 +31,19 @@ home, the palace job) is in `docs/series-plan.md`.
 ## How it works
 - `episodes/<id>/script.json`: `date` (first day it may go out), lines (`shot`, `who`, `text`, `gap`, `fx`, `hush`, `take`), hook card, caption.
 - `episodes/<id>/shots.js`: one function per shot id; `night` lists the shots lit as night.
-- `engine/stage.js`: Fig (`Fg`), the officer (`Cop`), people, props (bin, barbecue, drumstick), sets (`door10` = the front door, `garden`).
+- `engine/stage.js`: Fig (`Fg`), the officer (`Cop`), the man in slippers (`Man`: hooded dressing gown, only ever seen from behind, nobody in particular), people,
+  props (bin, padlock, rubbish bag, sausage string `links`, sprinkler, barbecue, drumstick), sets (`door10` = the front door, `garden`).
+- Story so far, keep it true in later episodes: since episode 2 the bin has a hasp (`bin.hasp(1)`) and its padlock was left lying on the grass in front of the bin;
+  a pop-up sprinkler came up in the lawn near the shed at the end of episode 2 (episode 3 is the sprinkler).
 - `engine/voices.py <id>` records new lines with Chatterbox Turbo from `engine/voices/fig.flac` (a made-up British voice, not a real person);
   commit the recordings. `engine/sound.py <id>` mixes and sets the timing. `engine/render.js <id>` renders; `... stills 1,5,20` for check frames
   (`W=540` for bigger ones).
 - GitHub renders slowly, so push the finished `video.mp4` as the only file on a branch `renders/<id>`; workflow `episode` posts that one.
-- Workflow `episode` is run by hand (tick `post`). There are no timers yet: Kieron wants two a day, times still to be chosen.
+- `engine/thumb.js <id> <seconds> "LINE ONE" "LINE TWO" <out.jpg>` makes the thumbnail Kieron asks for with each video (a frame without captions plus the title).
+- Workflow `episode` is run by hand (tick `post`, and give `youtube_at` a UTC time so YouTube publishes it later). Upload in the morning (after 08:15 UK):
+  Upload-Post's shared YouTube limit refuses evening uploads. Kieron wants two a day; proposed 12:30 and 19:00 UK, not yet confirmed. Episode 1 was uploaded by hand.
 
 ## Setup
 `npm ci`, `pip install -r requirements.txt`, ffmpeg. Recording needs `requirements-voices.txt` in its own virtual environment.
-Secret `UPLOAD_POST_API_KEY`; variables `UPLOAD_POST_USER` (Fig's own Upload-Post profile; default `Figthefox`), `PLATFORMS` (default `tiktok,youtube`) and
+Secret `UPLOAD_POST_API_KEY`; variables `UPLOAD_POST_USER` (Fig's own Upload-Post profile; default `Figthefox`), `PLATFORMS` (default `youtube`; make it `tiktok,youtube` once Fig has a TikTok account connected) and
 optionally `POSTING_ENABLED`.

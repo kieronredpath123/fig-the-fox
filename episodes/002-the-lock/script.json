@@ -1,0 +1,291 @@
+{
+ "title": "The lock",
+ "card": [
+  "THEY LOCKED",
+  "MY BIN"
+ ],
+ "approved": false,
+ "date": "2027-01-01",
+ "yt_title": "They put a lock on the bin at Number 10. The fox has three plans",
+ "caption": "three plans, zero thumbs. still got the sausages",
+ "description": "Fig is a street fox who lives under the shed at Number 10. Last night he raided the bin. Tonight the bin has a padlock. An original animated comedy series, new jobs every day.",
+ "hashtags": [
+  "fox",
+  "animation",
+  "funny",
+  "london",
+  "downingstreet"
+ ],
+ "room": "garden",
+ "highlight": [
+  "lock",
+  "bin",
+  "one",
+  "overreaction",
+  "shiny",
+  "smug",
+  "worth",
+  "teeth",
+  "retired",
+  "fine",
+  "nicely",
+  "open",
+  "thinking",
+  "brute",
+  "eating",
+  "door",
+  "hide",
+  "slippers",
+  "key",
+  "bag",
+  "mine",
+  "telly",
+  "grass",
+  "plans",
+  "beaten",
+  "easy",
+  "hello",
+  "sausages",
+  "four",
+  "hands",
+  "help",
+  "lost",
+  "hissing"
+ ],
+ "lines": [
+  {
+   "shot": "hook",
+   "who": "fig",
+   "text": "They put a lock on my bin.",
+   "gap": 0.3
+  },
+  {
+   "shot": "hook",
+   "who": "fig",
+   "text": "I took one chicken leg. One.",
+   "gap": 0.3
+  },
+  {
+   "shot": "hook",
+   "who": "fig",
+   "text": "This is an overreaction.",
+   "gap": 0.4
+  },
+  {
+   "shot": "lockcu",
+   "who": "fig",
+   "text": "Look at it. Shiny. Smug.",
+   "gap": 0.4
+  },
+  {
+   "shot": "worth",
+   "who": "fig",
+   "text": "Nobody locks a bin unless the bin is worth it.",
+   "gap": 0.5,
+   "take": 2
+  },
+  {
+   "shot": "teeth",
+   "who": "fig",
+   "text": "Plan A. Teeth.",
+   "gap": 1.2,
+   "fx": [
+    [
+     "clang",
+     1.5
+    ]
+   ]
+  },
+  {
+   "shot": "sore",
+   "who": "fig",
+   "text": "Plan A is retired.",
+   "gap": 0.3
+  },
+  {
+   "shot": "sore",
+   "who": "fig",
+   "text": "My teeth are fine. Thank you for asking.",
+   "gap": 0.5,
+   "take": 2
+  },
+  {
+   "shot": "ask",
+   "who": "fig",
+   "text": "Plan B. I ask it nicely.",
+   "gap": 0.4
+  },
+  {
+   "shot": "ask",
+   "who": "fig",
+   "text": "Open.",
+   "gap": 1.3,
+   "hush": true
+  },
+  {
+   "shot": "think",
+   "who": "fig",
+   "text": "It is thinking about it.",
+   "gap": 0.5,
+   "hush": true
+  },
+  {
+   "shot": "ram",
+   "who": "fig",
+   "text": "Plan C. Brute force.",
+   "gap": 1.3,
+   "fx": [
+    [
+     "thud",
+     1.95
+    ]
+   ]
+  },
+  {
+   "shot": "dazed",
+   "who": "fig",
+   "text": "The bin has been eating well.",
+   "gap": 0.5
+  },
+  {
+   "shot": "door",
+   "who": "fig",
+   "text": "Door. Someone is coming. Hide.",
+   "gap": 0.6,
+   "fx": [
+    [
+     "click",
+     0.0
+    ]
+   ],
+   "hush": true
+  },
+  {
+   "shot": "man",
+   "who": "fig",
+   "text": "That is the man in slippers. He lives here.",
+   "gap": 0.3,
+   "hush": true
+  },
+  {
+   "shot": "key",
+   "who": "fig",
+   "text": "He has a key. Of course he has a key.",
+   "gap": 0.8,
+   "hush": true,
+   "fx": [
+    [
+     "click",
+     2.6
+    ],
+    [
+     "thud",
+     3.0
+    ]
+   ]
+  },
+  {
+   "shot": "bagin",
+   "who": "fig",
+   "text": "In goes a bag. That is my bag now.",
+   "gap": 1.6,
+   "hush": true,
+   "fx": [
+    [
+     "rustle",
+     1.0
+    ],
+    [
+     "thud",
+     2.9
+    ]
+   ],
+   "take": 2
+  },
+  {
+   "shot": "watch",
+   "who": "fig",
+   "text": "And off he goes. Back to the telly.",
+   "gap": 0.6,
+   "hush": true,
+   "fx": [
+    [
+     "click",
+     2.3
+    ]
+   ]
+  },
+  {
+   "shot": "left",
+   "who": "fig",
+   "text": "He left the lock on the grass.",
+   "gap": 0.4
+  },
+  {
+   "shot": "left",
+   "who": "fig",
+   "text": "Three plans. Beaten by a man in slippers.",
+   "gap": 0.5
+  },
+  {
+   "shot": "lid",
+   "who": "fig",
+   "text": "Easy.",
+   "gap": 0.9,
+   "fx": [
+    [
+     "thud",
+     0.75
+    ],
+    [
+     "pop",
+     0.8
+    ]
+   ]
+  },
+  {
+   "shot": "grab",
+   "who": "fig",
+   "text": "Hello, you.",
+   "gap": 1.6,
+   "fx": [
+    [
+     "pop",
+     1.75
+    ]
+   ]
+  },
+  {
+   "shot": "prize",
+   "who": "fig",
+   "text": "Sausages. Four of them. Still holding hands.",
+   "gap": 0.3
+  },
+  {
+   "shot": "prize",
+   "who": "fig",
+   "text": "Who throws these away? These people need help.",
+   "gap": 0.5,
+   "take": 2
+  },
+  {
+   "shot": "home",
+   "who": "fig",
+   "text": "Tonight, the lock lost.",
+   "gap": 0.7
+  },
+  {
+   "shot": "hiss",
+   "who": "fig",
+   "text": "Hang on. Why is the grass hissing?",
+   "gap": 1.2,
+   "hush": true,
+   "fx": [
+    [
+     "hiss",
+     0.0
+    ]
+   ]
+  }
+ ]
+}

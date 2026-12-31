@@ -90,7 +90,23 @@ const drum=mk(g=>{add(g,cap(.03,.3),0xfbf1e2,.16,.11,0).rotation.z=1.57;for(cons
 const bin=mk(g=>{const c=0x3f7f4c;add(g,rbox(1.1,1.9,1.1,.08),c,0,1.1,0);for(const s of[-1,1])add(g,cyl,M(0x23252c,.4),s*.56,.2,-.4,.2,.12,.2).rotation.z=1.57;add(g,rbox(1.0,.1,.12,.03),0x346a40,0,2.0,-.62);
  g.bags=G(g);for(const[x,z,r]of[[-.25,-.2,.32],[.22,-.15,.3],[0,.25,.3],[-.3,.3,.22],[.3,.3,.24]])add(g.bags,sph,M(0x2a2c33,.35),x,2.04,z,r,.13,r);
  const l=g.lid=G(g,0,2.06,-.55);add(l,rbox(1.2,.1,1.2,.04),0x346a40,0,.03,.58);add(l,rbox(.5,.06,.1,.02),0x2c5936,0,.03,1.2);
+ // the hasp fitted after episode 1 (bin.hasp(1) shows it): a staple on the front of the body and a plate on the lid that drops over it. The padlock goes through the staple at (0,1.836,.668).
+ const stl=M(0xc9d0d8,.2),stp=add(g,new T.TorusGeometry(.06,.014,8,24),stl,0,1.85,.63);stp.rotation.y=1.57;const pl=add(l,rbox(.13,.3,.02,.008),stl,0,-.11,1.19);g.hasp=v=>{stp.visible=pl.visible=!!v};g.hasp(0);
  add(g,new T.PlaneGeometry(.6,.5),text(300,250,(x,w,h)=>{x.fillStyle='#3f7f4c';x.fillRect(0,0,w,h);x.fillStyle='#fff';x.font=`900 150px ${F}`;x.textAlign='center';x.fillText('10',w/2,180)}),0,1.25,.56).castShadow=false});
+// padlock: its origin is the top of the shackle, the point it hangs from. padlock.open(1) swings the shackle open. Lying down: rotation.x=-1.57, y=.035
+const padlock=mk(g=>{const st=M(0xc9d0d8,.2),sh=g.sh=G(g,-.06,-.06,0);add(sh,new T.TorusGeometry(.06,.016,10,24,Math.PI),st,.06,0,0);for(const x of[0,.12])add(sh,cap(.016,.06),st,x,-.03,0);
+ add(g,rbox(.2,.16,.07,.02),M(0xe2a93b,.25),0,-.2,0);add(g,sph,0x3a2a12,0,-.2,.036,.02,.03,.01)});
+padlock.open=v=>{padlock.sh.rotation.y=-v*2.2;padlock.sh.position.y=-.06+v*.035};
+// a tied rubbish bag standing on its base; the knot is at y=.72
+const bag=mk(g=>{const m=M(0x2a2c33,.35);add(g,sph,m,0,.3,0,.3,.3,.28);add(g,sph,m,0,.6,0,.1,.12,.1);add(g,sph,m,0,.7,0,.07,.04,.07)});
+// four sausages in a string. links.pose(0) = lying in a line along x; links.pose(1) = hung over something at the origin, two each side
+const links=mk(g=>{g.s=[];for(let i=0;i<4;i++){const q=G(g);sausage.children.forEach(c=>q.add(c.clone()));g.s.push(q)}});
+links.pose=d=>links.s.forEach((q,i)=>{const s=i<2?-1:1,k=i==0||i==3?1:0;if(d){q.position.set(s*.1+.07,-.3-k*.5,0);q.rotation.set(0,0,1.57)}else{q.position.set(s*(.25+k*.5),0,i%2?.04:-.04);q.rotation.set(0,i%2?.16:-.16,0)}});
+// pop-up lawn sprinkler: y=0 is fully up, y=-.34 is down in the grass
+const sprinkler=mk(g=>{add(g,cyl,M(0x23252c,.4),0,.12,0,.06,.24,.06);add(g,cyl,M(0xe2a93b,.25),0,.27,0,.08,.06,.08);add(g,cyl,M(0x23252c,.4),0,.31,0,.03,.03,.03)});
+// the man in slippers: hooded dressing gown, pyjamas. The hood covers his whole head and shots only see his back: he is nobody in particular.
+const Man=person({skin:0xe0b090,top:0x7a2338,leg:0x9db7d9,hair:0x6a6a70,shoe:0xb08a5a,sleeve:0x7a2338,fore:0x7a2338,plain:1});
+add(Man.g,cyl,0x7a2338,0,1.3,0,.45,.95,.37);add(Man.head,sph,0x7a2338,0,.04,-.02,.53,.57,.53);add(Man.g,cyl,0x4f1524,0,1.62,0,.46,.1,.38);
 // ---------- sets
 // The back garden of number 14: fence along the back, the shed Fig lives under on the left, house backs and sky beyond.
 // garden.night(1) switches the sky, moon and windows; garden.lamp is the security light on the shed (lamp.on(1))
@@ -136,11 +152,11 @@ const door10=mk(g=>{const bricks=text(1400,900,(x,w,h)=>{x.fillStyle='#2b2728';x
  g.win=new T.MeshBasicMaterial({color:0xbfe3f5});for(const s of[-1,1]){add(g,rbox(1.9,3.2,.1,.03),0xf2efe8,s*3.9,3.6,-2.55);add(g,new T.PlaneGeometry(1.65,2.95),g.win,s*3.9,3.6,-2.49).castShadow=false;add(g,rbox(1.65,.07,.04,.01),0xf2efe8,s*3.9,3.6,-2.47);add(g,rbox(.06,2.95,.04,.01),0xf2efe8,s*3.9,3.6,-2.47)}});
 door10.night=n=>{door10.lantern.emissiveIntensity=n?2.2:.2;door10.win.color.set(n?0xffd98a:0xbfe3f5);door10.fan.color.set(n?0xffe2a0:0xdfeef5)};
 const lamp10=new T.PointLight(0xffd9a0,0,12,1.2);lamp10.position.set(0,4.6,-1.0);S.add(lamp10);
-const all=[Fg.g,Cop.g,drum,sausage,bbq,bin,garden,door10];
+const all=[Fg.g,Cop.g,Man.g,drum,sausage,links,padlock,bag,sprinkler,bbq,bin,garden,door10];
 const put=(o,x,y,z,r=0,s=1)=>{o.visible=true;if(o.k)o.k.rotation.x=0;o.rotation.order='XYZ';o.position.set(x,y,z);o.rotation.set(0,r,0);o.scale.setScalar(s)};
 export const view={wide:0};const look=(p,q,f=35)=>{cam.fov=f+view.wide;cam.position.set(...p);cam.lookAt(...q);cam.updateProjectionMatrix();sun.target.position.set(q[0],q[1]*.5,0)};
 const mix=(a,b,t)=>a.map((v,i)=>lerp(v,b[i],t));
 const dolly=(p,p1,q,q1,u,f)=>look(mix(p,p1,ez(u)),mix(q,q1,ez(u)),f);
 const line=(x,a,b,c)=>{x.font=`800 ${c??60}px ${F}`;x.fillText(a,60,b)};
-export const kit={NEW,drum,Cop,door10,lamp10,Fg,fox,person,sausage,bbq,bin,garden,flood,sun,hemi,talk:()=>0,T,S,M,G,add,sph,cyl,cap,rbox,text,mk,all,F,cl,ez,pop,lerp,mix,put,look,dolly,line};
+export const kit={NEW,drum,Man,padlock,bag,links,sprinkler,Cop,door10,lamp10,Fg,fox,person,sausage,bbq,bin,garden,flood,sun,hemi,talk:()=>0,T,S,M,G,add,sph,cyl,cap,rbox,text,mk,all,F,cl,ez,pop,lerp,mix,put,look,dolly,line};
 export {R,S,cam,hemi,sun};

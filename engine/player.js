@@ -21,7 +21,7 @@ function wordTimes(s,w){
 const chunk=shots.map(s=>{const w=s.text.split(' ').filter(x=>x!='...'),at=wordTimes(s,w);let out=[],cur=[];
   w.forEach((x,i)=>{cur.push({x,a:at[i]});const nx=w[i+1];if(!nx||/[.!?,]$/.test(x)||cur.map(q=>q.x).join(' ').length+nx.length>15){out.push(cur);cur=[]}});return out});
 const O=document.getElementById('o').getContext('2d');
-window.draw=g=>{let i=shots.findLastIndex(s=>g>=s.t-(s.n?0:.06));i=Math.max(0,i);const s=shots[i];mouthNow=who=>s.who==who?s.mouth?.[Math.floor((g-s.t)*24)]??0:0;kit.all.forEach(o=>o.visible=false);kit.garden.lamp.on(0);kit.bbq.sausages.forEach(x=>x.visible=true);kit.bin.lid.rotation.x=0;
+window.draw=g=>{let i=shots.findLastIndex(s=>g>=s.t-(s.n?0:.06));i=Math.max(0,i);const s=shots[i];mouthNow=who=>s.who==who?s.mouth?.[Math.floor((g-s.t)*24)]??0:0;kit.all.forEach(o=>o.visible=false);kit.garden.lamp.on(0);kit.bbq.sausages.forEach(x=>x.visible=true);kit.bin.lid.rotation.x=0;kit.bin.hasp(0);kit.bin.rotation.z=0;
  const n=EP.night?.includes(s.shot);hemi.intensity=n?.42:1.2;S.environmentIntensity=n?.05:.22;kit.garden.night(n);kit.door10.night(n);kit.lamp10.intensity=0;hemi.color.set(n?0x8fa0e8:0xfff4e4);sun.intensity=n?.95:2.6;sun.color.set(n?0xaebcff:0xfff0d8);
  const t=Math.max(0,g-s.t);S.background=new kit.T.Color(n?0x1a2146:0x9fd8f5);view.wide=EP.wide?.[s.shot]??0;SH[s.shot](t,t/(s.end-s.t),g,s.n);kit.bin.bags.visible=kit.bin.lid.rotation.x<-.6;R.render(S,cam);if(kit.NEW){O.filter='saturate(1.25) contrast(1.06)';O.drawImage(R.domElement,0,0);O.filter='none';const v=O.createRadialGradient(540,900,700,540,960,1250);v.addColorStop(0,'rgba(20,10,40,0)');v.addColorStop(1,'rgba(20,10,40,.38)');O.fillStyle=v;O.fillRect(0,0,1080,1920)}else O.drawImage(R.domElement,0,0);
  // captions
