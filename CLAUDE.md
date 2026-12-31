@@ -40,5 +40,5 @@ home, the palace job) is in `docs/series-plan.md`.
 
 ## Setup
 `npm ci`, `pip install -r requirements.txt`, ffmpeg. Recording needs `requirements-voices.txt` in its own virtual environment.
-Secret `UPLOAD_POST_API_KEY`; variables `UPLOAD_POST_USER` (Fig's own Upload-Post profile), `PLATFORMS` (default `tiktok,youtube`) and
+Secret `UPLOAD_POST_API_KEY`; variables `UPLOAD_POST_USER` (Fig's own Upload-Post profile; default `Figthefox`), `PLATFORMS` (default `tiktok,youtube`) and
 optionally `POSTING_ENABLED`.
