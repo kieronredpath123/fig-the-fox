@@ -12,7 +12,7 @@ const carry=(x,z,r)=>put(drum,x+Math.sin(r)*.62,.76,z+Math.cos(r)*.62,r);
 // where Fig sits after the raid, and the drumstick on the grass in front of him
 const SIT=[.5,0,.3,-.25],onGrass=()=>put(drum,.55,0,1.15,.4);
 return {
-hook(t,u,g,n){front(g);Fg.at(-.5,0,.3,.15);Fg.set(g,{lid:.25,brow:.2,look:[0,.1],mouth:say(),tilt:n?.06:0});dolly([.3,2.9,10.5],[.1,2.6,8.8],[.3,1.7,-1],[.1,1.5,-1],n?.5+u/2:u/2,44)},
+hook(t,u,g,n){front(g);Fg.at(-.5,0,.3,.15);Fg.set(g,{lid:.25,brow:.2,look:[0,.1],mouth:say(),tilt:n?.06:0});dolly([.85,2.9,10.8],[.75,2.6,9.4],[.85,1.7,-1],[.75,1.5,-1],n?.5+u/2:u/2,44)},
 cop(t,u,g,n){front(g);Fg.at(.9,0,.5,.75);const w=n?Math.sin(t*9)*.35:0;Fg.set(g,{lid:.2,brow:n?.4:.1,look:[.2,.7],nod:-.3,mouth:say()});if(n)Fg.arm[1].rotation.set(-2.4,0,w);
  dolly([-.4,1.7,7.4],[-.1,1.7,6.8],[1.5,1.95,-.3],[1.55,2.0,-.3],n?1:u,44)},
 under(t,u,g,n){yard();Fg.at(-1.5,0,.5,.3);Fg.set(g,{lid:n?.2:.3,brow:n?.5:.1,up:n?1:0,look:[-.1,.05],mouth:say(),tilt:n?.06:0,turn:n?0:.25*ez(1-t/1.2)});
@@ -32,7 +32,7 @@ prize(t,u,g,n){u=n?1:u;yard(OPEN);Fg.at(...SIT);Fg.set(g,{lid:.3,brow:.2,look:[0
 light(t,u,g){yard(OPEN);garden.lamp.on(t>.08?1:0);Fg.at(...SIT);Fg.set(g,{lid:0,up:1,brow:-.6,pup:.6,noblink:1,look:[-.5,.3]});carry(.5,.3,-.25);look([.2,2.1,7.6],[.1,1.5,-.8],42)},
 freeze(t,u,g,n){yard(OPEN);garden.lamp.on(1);const sh=n?Math.sin(t*40)*.006*cl(t/2):0;Fg.at(.5+sh,0,.3,-.25);const e=Math.sin(t*5)>0?.5:-.5;Fg.set(g,{lid:0,up:1,brow:-.6,pup:n?.5:.6,noblink:1,look:[!n&&t>1.2?e:-.5,.1]});carry(.5+sh,.3,-.25);
  n?dolly([.3,1.15,2.5],[.35,1.12,2.2],[.45,1.02,.3],[.45,1.02,.3],u):dolly([.1,1.25,3.2],[.2,1.2,2.8],[.45,1.0,.3],[.45,1.0,.3],u)},
-off(t,u,g){yard(OPEN);const on=t<.25;garden.lamp.on(on?1:0);Fg.at(...SIT);const r=on?0:ez((t-.25)/.6);Fg.set(g,{lid:.3*r,up:1-r,brow:-.6+1.0*r,pup:lerp(.6,1,r),noblink:on,look:[-.5*(1-r),.3*(1-r)],mouth:say()});carry(.5,.3,-.25);look([.2,2.1,7.6],[.1,1.5,-.8],42)},
+off(t,u,g){yard(OPEN);const on=t<.25;garden.lamp.on(on?1:0);Fg.at(...SIT);const r=on?0:ez((t-.25)/.6);Fg.set(g,{lid:.3*r,up:1-r,brow:-.6+1.0*r,pup:lerp(.6,1,r),noblink:on,look:[-.5*(1-r),.3*(1-r)],mouth:say()});t<.55?carry(.5,.3,-.25):onGrass();look([.2,2.1,7.6],[.1,1.5,-.8],42)},
 home(t,u,g,n){yard(OPEN);Fg.at(-1.5,0,.5,.3);Fg.set(g,{lid:n?.4:.3,brow:n?.5:.2,look:[-.1,.05],mouth:say(),tilt:n?.07:0});put(drum,-1.25,0,1.3,.4);
  n?dolly([-.7,1.5,4.4],[.1,2.1,8.2],[-1.4,1.05,.4],[-.2,1.5,-.8],u,42):dolly([-.8,1.3,3.9],[-.7,1.5,4.4],[-1.5,1.0,.5],[-1.4,1.05,.4],u,42)},
 }};
