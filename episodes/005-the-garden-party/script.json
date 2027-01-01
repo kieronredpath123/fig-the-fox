@@ -1,0 +1,267 @@
+{
+ "title": "The garden party",
+ "card": [
+  "A PARTY IN",
+  "MY GARDEN"
+ ],
+ "approved": true,
+ "date": "2027-01-02",
+ "slot": "19:00",
+ "yt_title": "There is a garden party at Number 10. The fox and the robin have a plan",
+ "caption": "nobody invited me. i live here. took three sausages on principle",
+ "description": "Fig is a street fox who lives under the shed at Number 10. Tonight there is a party in his garden, a barbecue, and a robin who works for crumbs. An original animated comedy series, new jobs every day.",
+ "hashtags": [
+  "fox",
+  "animation",
+  "funny",
+  "london",
+  "downingstreet"
+ ],
+ "room": "garden",
+ "highlight": [
+  "party",
+  "garden",
+  "invited",
+  "live",
+  "chairs",
+  "flags",
+  "barbecue",
+  "six",
+  "sausages",
+  "unguarded",
+  "almost",
+  "chef",
+  "dressing",
+  "gown",
+  "told",
+  "robin",
+  "hat",
+  "crumbs",
+  "robber",
+  "beaten",
+  "tea",
+  "bag",
+  "turn",
+  "hot",
+  "warns",
+  "dinner",
+  "system",
+  "wages",
+  "agreed",
+  "crumb",
+  "whole",
+  "flying",
+  "partner",
+  "shed",
+  "pointing"
+ ],
+ "lines": [
+  {
+   "shot": "hook",
+   "who": "fig",
+   "text": "There is a party in my garden.",
+   "gap": 0.3
+  },
+  {
+   "shot": "hook",
+   "who": "fig",
+   "text": "Nobody invited me. I live here.",
+   "gap": 0.3
+  },
+  {
+   "shot": "hook",
+   "who": "fig",
+   "text": "Chairs. Flags. And that.",
+   "gap": 0.5
+  },
+  {
+   "shot": "grill",
+   "who": "fig",
+   "text": "A barbecue. Six sausages. Cooking in the open. Unguarded.",
+   "gap": 0.4
+  },
+  {
+   "shot": "chef",
+   "who": "fig",
+   "text": "Almost unguarded.",
+   "gap": 0.4,
+   "hush": true
+  },
+  {
+   "shot": "chef",
+   "who": "fig",
+   "text": "The man in slippers is the chef. He is cooking in his dressing gown.",
+   "gap": 0.3,
+   "hush": true
+  },
+  {
+   "shot": "chef",
+   "who": "fig",
+   "text": "Nobody has told him. I am not going to.",
+   "gap": 0.5,
+   "hush": true
+  },
+  {
+   "shot": "brief",
+   "who": "fig",
+   "text": "This is a two animal job. Robin.",
+   "gap": 0.3,
+   "fx": [
+    [
+     "chirp",
+     2.4
+    ]
+   ]
+  },
+  {
+   "shot": "brief",
+   "who": "fig",
+   "text": "You do the hat. I do the sausages.",
+   "gap": 0.5,
+   "fx": [
+    [
+     "chirp",
+     2.6
+    ],
+    [
+     "chirp",
+     2.75
+    ],
+    [
+     "chirp",
+     2.9
+    ]
+   ]
+  },
+  {
+   "shot": "brief",
+   "who": "fig",
+   "text": "Yes. Three crumbs. Fine. Robber.",
+   "gap": 0.5
+  },
+  {
+   "shot": "go",
+   "who": "fig",
+   "text": "And there he goes.",
+   "gap": 0.5,
+   "fx": [
+    [
+     "chirp",
+     0.9
+    ],
+    [
+     "chirp",
+     1.05
+    ]
+   ]
+  },
+  {
+   "shot": "flap",
+   "who": "fig",
+   "text": "Look at that. A grown man, beaten by a tea bag.",
+   "gap": 0.4
+  },
+  {
+   "shot": "snatch",
+   "who": "fig",
+   "text": "My turn.",
+   "gap": 1.3,
+   "fx": [
+    [
+     "pop",
+     1.35
+    ]
+   ]
+  },
+  {
+   "shot": "hot",
+   "who": "fig",
+   "text": "Hot. Hot. Hot. Hot.",
+   "gap": 0.3
+  },
+  {
+   "shot": "hot",
+   "who": "fig",
+   "text": "Nobody warns you about that part.",
+   "gap": 0.5
+  },
+  {
+   "shot": "again",
+   "who": "fig",
+   "text": "One is not a dinner. Back we go.",
+   "gap": 1.4,
+   "fx": [
+    [
+     "pop",
+     2.55
+    ]
+   ]
+  },
+  {
+   "shot": "system",
+   "who": "fig",
+   "text": "Two. Three. I have a system now.",
+   "gap": 0.5
+  },
+  {
+   "shot": "pay",
+   "who": "fig",
+   "text": "Here he comes. He wants his wages.",
+   "gap": 0.6,
+   "fx": [
+    [
+     "chirp",
+     0.3
+    ]
+   ]
+  },
+  {
+   "shot": "thief",
+   "who": "fig",
+   "text": "That is not a crumb. That is a whole sausage.",
+   "gap": 0.3,
+   "fx": [
+    [
+     "chirp",
+     0.0
+    ],
+    [
+     "pop",
+     0.2
+    ]
+   ]
+  },
+  {
+   "shot": "thief",
+   "who": "fig",
+   "text": "He is the size of a tea bag. How is he flying?",
+   "gap": 0.5
+  },
+  {
+   "shot": "count",
+   "who": "fig",
+   "text": "Two sausages. One partner. Good night's work.",
+   "gap": 0.6
+  },
+  {
+   "shot": "machine",
+   "who": "fig",
+   "text": "Hang on. What is that by the shed?",
+   "gap": 0.3,
+   "hush": true
+  },
+  {
+   "shot": "machine",
+   "who": "fig",
+   "text": "Why is it pointing at me?",
+   "gap": 1.3,
+   "hush": true,
+   "fx": [
+    [
+     "thud",
+     1.6
+    ]
+   ]
+  }
+ ]
+}

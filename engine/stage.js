@@ -82,7 +82,7 @@ const bbq=mk(g=>{const blk=M(0x23252c,.3),st=M(0xc4ccd4,.25);for(let i=0;i<3;i++
  const bowl=add(g,new T.SphereGeometry(1,40,20,0,7,Math.PI/2,Math.PI/2),blk,0,1.5,0,.72,.5,.72);bowl.material.side=T.DoubleSide;add(g,new T.TorusGeometry(.72,.035,10,48),st,0,1.5,0).rotation.x=1.57;
  g.glow=new T.MeshStandardMaterial({color:0x3a1a10,emissive:0xff5a1e,emissiveIntensity:.9});add(g,cyl,g.glow,0,1.4,0,.62,.04,.62).castShadow=false;
  add(g,cyl,st,0,1.5,0,.7,.02,.7);for(let i=-5;i<6;i++)add(g,cap(.012,1.3*Math.sqrt(1-(i*.12/.7)**2)),M(0x4a4e58,.3),i*.12,1.52,0).rotation.x=1.57;
- g.sausages=[];for(let i=0;i<6;i++){const s=G(g,-.3+(i%3)*.3,1.535,-.16+Math.floor(i/3)*.32);s.rotation.y=1.57+(i%2?.12:-.1);const m=sausage.children.map(c=>c.clone());m.forEach(c=>s.add(c));s.scale.setScalar(.72);g.sausages.push(s)}
+ g.sausages=[];for(let i=0;i<6;i++){const s=G(g,-.25+(i%2)*.5,1.535,-.3+Math.floor(i/2)*.3);s.rotation.y=(i%2?.12:-.1);const m=sausage.children.map(c=>c.clone());m.forEach(c=>s.add(c));s.scale.setScalar(.72);g.sausages.push(s)}
  g.smoke=[];const sm=new T.MeshStandardMaterial({color:0xffffff,transparent:true,opacity:.22,roughness:1});for(let i=0;i<6;i++){const q=add(g,sph,sm,0,0,0,.2);q.castShadow=q.receiveShadow=false;g.smoke.push(q)}});
 // a chicken drumstick lying along x on the ground (put it at y=.78 in front of Fig's snout to be carried)
 const drum=mk(g=>{add(g,cap(.03,.3),0xfbf1e2,.16,.11,0).rotation.z=1.57;for(const z of[-.035,.035])add(g,sph,0xfbf1e2,.34,.11,z,.045);add(g,sph,0xb5713a,-.1,.11,0,.17,.11,.12)});
@@ -117,6 +117,15 @@ const robin=mk(g=>{const br=0x7a5a3c;add(g,sph,br,0,.19,0,.12,.11,.13);add(g,sph
 // the man in slippers: hooded dressing gown, pyjamas. The hood covers his whole head and shots only see his back: he is nobody in particular.
 const Man=person({skin:0xe0b090,top:0x7a2338,leg:0x9db7d9,hair:0x6a6a70,shoe:0xb08a5a,sleeve:0x7a2338,fore:0x7a2338,plain:1});
 add(Man.g,cyl,0x7a2338,0,1.3,0,.45,.95,.37);add(Man.head,sph,0x7a2338,0,.04,-.02,.53,.57,.53);add(Man.g,cyl,0x4f1524,0,1.62,0,.46,.1,.38);
+// a white folding garden chair, facing +z; its seat is at y=.78
+const chair=()=>mk(g=>{const w=M(0xf1efe9,.3);add(g,rbox(.74,.06,.7,.02),w,0,.78,0);add(g,rbox(.74,.7,.06,.02),w,0,1.3,-.33);for(const x of[-.32,.32])for(const z of[-.3,.3])add(g,cyl,w,x,.39,z,.03,.78,.03);for(const x of[-.32,.32])add(g,cyl,w,x,1.1,-.33,.03,.5,.03)});
+const chairs=[chair(),chair(),chair()];
+// three loose sausages (taken off the barbecue): each lies along x like `sausage`
+const loose=[0,1,2].map(()=>mk(g=>sausage.children.forEach(c=>g.add(c.clone()))));
+// party bunting hung along the top of the fence: put(bunting,0,0,0) in the garden
+const bunting=mk(g=>{add(g,rbox(19,.025,.025,.01),0xf4f4f0,0,3.0,-2.6);const tri=new T.ConeGeometry(.16,.34,3);for(let i=0;i<40;i++){const f=add(g,tri,[0xe8552e,0xf7d038,0x4aa3df,0xf4f4f0][i%4],-9.2+i*.47,2.8,-2.6,1,1,.12);f.rotation.z=Math.PI}});
+// the tennis ball launcher that arrives at the end of episode 5: a box on wheels with a tube, pointing along +z; launcher.ball is the ball in its mouth
+const launcher=mk(g=>{const c=0x2f6fb0;add(g,rbox(.8,.6,1.0,.06),c,0,.5,0);for(const x of[-.42,.42])for(const z of[-.3,.3])add(g,cyl,M(0x23252c,.4),x,.18,z,.18,.1,.18).rotation.z=1.57;const tb=add(g,cyl,M(0x23252c,.4),0,.95,.35,.16,.8,.16);tb.rotation.x=1.1;g.ball=add(g,sph,0xd8f03a,0,1.13,.72,.13);add(g,sph,M(0xe8552e,.3),.25,.82,-.2,.05)});
 // ---------- sets
 // The back garden of number 14: fence along the back, the shed Fig lives under on the left, house backs and sky beyond.
 // garden.night(1) switches the sky, moon and windows; garden.lamp is the security light on the shed (lamp.on(1))
@@ -162,11 +171,11 @@ const door10=mk(g=>{const bricks=text(1400,900,(x,w,h)=>{x.fillStyle='#2b2728';x
  g.win=new T.MeshBasicMaterial({color:0xbfe3f5});for(const s of[-1,1]){add(g,rbox(1.9,3.2,.1,.03),0xf2efe8,s*3.9,3.6,-2.55);add(g,new T.PlaneGeometry(1.65,2.95),g.win,s*3.9,3.6,-2.49).castShadow=false;add(g,rbox(1.65,.07,.04,.01),0xf2efe8,s*3.9,3.6,-2.47);add(g,rbox(.06,2.95,.04,.01),0xf2efe8,s*3.9,3.6,-2.47)}});
 door10.night=n=>{door10.lantern.emissiveIntensity=n?2.2:.2;door10.win.color.set(n?0xffd98a:0xbfe3f5);door10.fan.color.set(n?0xffe2a0:0xdfeef5)};
 const lamp10=new T.PointLight(0xffd9a0,0,12,1.2);lamp10.position.set(0,4.6,-1.0);S.add(lamp10);
-const all=[Fg.g,Cop.g,Man.g,drum,sausage,links,padlock,bag,sprinkler,water,plate,toast,robin,bbq,bin,garden,door10];
+const all=[Fg.g,Cop.g,Man.g,drum,sausage,links,padlock,bag,sprinkler,water,plate,toast,robin,...chairs,...loose,bunting,launcher,bbq,bin,garden,door10];
 const put=(o,x,y,z,r=0,s=1)=>{o.visible=true;if(o.k)o.k.rotation.x=0;o.rotation.order='XYZ';o.position.set(x,y,z);o.rotation.set(0,r,0);o.scale.setScalar(s)};
 export const view={wide:0};const look=(p,q,f=35)=>{cam.fov=f+view.wide;cam.position.set(...p);cam.lookAt(...q);cam.updateProjectionMatrix();sun.target.position.set(q[0],q[1]*.5,0)};
 const mix=(a,b,t)=>a.map((v,i)=>lerp(v,b[i],t));
 const dolly=(p,p1,q,q1,u,f)=>look(mix(p,p1,ez(u)),mix(q,q1,ez(u)),f);
 const line=(x,a,b,c)=>{x.font=`800 ${c??60}px ${F}`;x.fillText(a,60,b)};
-export const kit={NEW,drum,Man,padlock,bag,links,sprinkler,water,plate,toast,robin,Cop,door10,lamp10,Fg,fox,person,sausage,bbq,bin,garden,flood,sun,hemi,talk:()=>0,T,S,M,G,add,sph,cyl,cap,rbox,text,mk,all,F,cl,ez,pop,lerp,mix,put,look,dolly,line};
+export const kit={NEW,drum,Man,padlock,bag,links,sprinkler,water,plate,toast,robin,chairs,loose,bunting,launcher,Cop,door10,lamp10,Fg,fox,person,sausage,bbq,bin,garden,flood,sun,hemi,talk:()=>0,T,S,M,G,add,sph,cyl,cap,rbox,text,mk,all,F,cl,ez,pop,lerp,mix,put,look,dolly,line};
 export {R,S,cam,hemi,sun};

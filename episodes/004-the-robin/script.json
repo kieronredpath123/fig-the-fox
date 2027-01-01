@@ -1,0 +1,321 @@
+{
+ "title": "The robin",
+ "card": [
+  "A ROBIN HAS",
+  "TAKEN MY FENCE"
+ ],
+ "approved": true,
+ "date": "2027-01-02",
+ "slot": "12:30",
+ "yt_title": "A robin moved into the garden at Number 10 and the fox is not coping",
+ "caption": "he is the size of a tea bag and he runs the garden now",
+ "description": "Fig is a street fox who lives under the shed at Number 10. A robin has landed on his fence and will not stop shouting. An original animated comedy series, new jobs every day.",
+ "hashtags": [
+  "fox",
+  "animation",
+  "funny",
+  "london",
+  "downingstreet"
+ ],
+ "room": "garden",
+ "highlight": [
+  "robin",
+  "fence",
+  "tea",
+  "bag",
+  "security",
+  "shouting",
+  "sunrise",
+  "badger",
+  "out",
+  "ruder",
+  "teeth",
+  "closer",
+  "price",
+  "crumb",
+  "toast",
+  "plate",
+  "hat",
+  "handling",
+  "different",
+  "grass",
+  "sprinkler",
+  "warned",
+  "dry",
+  "not",
+  "my",
+  "wages",
+  "two",
+  "deal",
+  "bargain",
+  "big",
+  "chairs",
+  "garden"
+ ],
+ "lines": [
+  {
+   "shot": "hook",
+   "who": "fig",
+   "text": "A robin has taken my fence.",
+   "gap": 0.3,
+   "fx": [
+    [
+     "chirp",
+     0.2
+    ]
+   ]
+  },
+  {
+   "shot": "hook",
+   "who": "fig",
+   "text": "He is the size of a tea bag. He thinks he is security.",
+   "gap": 0.3
+  },
+  {
+   "shot": "hook",
+   "who": "fig",
+   "text": "He has been shouting since sunrise. I look like a badger.",
+   "gap": 0.5,
+   "fx": [
+    [
+     "chirp",
+     3.4
+    ],
+    [
+     "chirp",
+     3.6
+    ]
+   ]
+  },
+  {
+   "shot": "shout",
+   "who": "fig",
+   "text": "I speak a little robin. That was, get out.",
+   "gap": 0.5,
+   "fx": [
+    [
+     "chirp",
+     2.9
+    ],
+    [
+     "chirp",
+     3.05
+    ],
+    [
+     "chirp",
+     3.2
+    ]
+   ]
+  },
+  {
+   "shot": "shout",
+   "who": "fig",
+   "text": "That one was ruder.",
+   "gap": 0.5
+  },
+  {
+   "shot": "teeth",
+   "who": "fig",
+   "text": "Plan A. I am a fox. I show him the teeth.",
+   "gap": 0.8
+  },
+  {
+   "shot": "closer",
+   "who": "fig",
+   "text": "He came closer. That is not how teeth work.",
+   "gap": 0.5,
+   "fx": [
+    [
+     "chirp",
+     0.1
+    ]
+   ]
+  },
+  {
+   "shot": "bribe",
+   "who": "fig",
+   "text": "Plan B. Everyone has a price.",
+   "gap": 0.3
+  },
+  {
+   "shot": "bribe",
+   "who": "fig",
+   "text": "One crumb of last night's toast.",
+   "gap": 0.7,
+   "fx": [
+    [
+     "pop",
+     2.0
+    ]
+   ]
+  },
+  {
+   "shot": "took",
+   "who": "fig",
+   "text": "He took the crumb. He is still shouting.",
+   "gap": 0.3,
+   "fx": [
+    [
+     "chirp",
+     2.5
+    ],
+    [
+     "chirp",
+     2.65
+    ]
+   ]
+  },
+  {
+   "shot": "took",
+   "who": "fig",
+   "text": "He wants the plate. The whole plate.",
+   "gap": 0.5
+  },
+  {
+   "shot": "hat",
+   "who": "fig",
+   "text": "And now he is on my hat.",
+   "gap": 0.4,
+   "hush": true
+  },
+  {
+   "shot": "hat",
+   "who": "fig",
+   "text": "Do not look at me. I am handling it.",
+   "gap": 0.6,
+   "hush": true
+  },
+  {
+   "shot": "alarm",
+   "who": "fig",
+   "text": "Hang on. That is a different shout.",
+   "gap": 0.3,
+   "hush": true,
+   "fx": [
+    [
+     "chirp",
+     0.0
+    ],
+    [
+     "chirp",
+     0.12
+    ],
+    [
+     "chirp",
+     0.24
+    ],
+    [
+     "chirp",
+     0.36
+    ]
+   ]
+  },
+  {
+   "shot": "alarm",
+   "who": "fig",
+   "text": "He is looking at the grass.",
+   "gap": 0.5,
+   "hush": true,
+   "fx": [
+    [
+     "rise",
+     0.6
+    ]
+   ]
+  },
+  {
+   "shot": "dodge",
+   "who": "fig",
+   "text": "The sprinkler. He warned me about the sprinkler.",
+   "gap": 0.4,
+   "fx": [
+    [
+     "hiss",
+     0.0
+    ],
+    [
+     "hiss",
+     1.3
+    ]
+   ]
+  },
+  {
+   "shot": "dry",
+   "who": "fig",
+   "text": "Dry. Completely dry. First time this week.",
+   "gap": 0.5
+  },
+  {
+   "shot": "deal",
+   "who": "fig",
+   "text": "New plan. The robin is not security.",
+   "gap": 0.3,
+   "take": 2
+  },
+  {
+   "shot": "deal",
+   "who": "fig",
+   "text": "The robin is my security.",
+   "gap": 0.5
+  },
+  {
+   "shot": "wages",
+   "who": "fig",
+   "text": "Wages. One crumb a day. He shouted. Two crumbs.",
+   "gap": 0.3,
+   "fx": [
+    [
+     "chirp",
+     2.2
+    ],
+    [
+     "chirp",
+     2.35
+    ]
+   ]
+  },
+  {
+   "shot": "wages",
+   "who": "fig",
+   "text": "We have a deal. He drives a hard bargain for a tea bag.",
+   "gap": 0.6,
+   "take": 2
+  },
+  {
+   "shot": "big",
+   "who": "fig",
+   "text": "What now? That is the big shout.",
+   "gap": 0.5,
+   "hush": true,
+   "fx": [
+    [
+     "chirp",
+     0.0
+    ],
+    [
+     "chirp",
+     0.1
+    ],
+    [
+     "chirp",
+     0.2
+    ],
+    [
+     "chirp",
+     0.3
+    ],
+    [
+     "chirp",
+     0.4
+    ]
+   ]
+  },
+  {
+   "shot": "chairs",
+   "who": "fig",
+   "text": "Chairs. Why are there chairs in my garden?",
+   "gap": 1.3,
+   "hush": true
+  }
+ ]
+}
