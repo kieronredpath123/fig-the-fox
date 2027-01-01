@@ -1,0 +1,275 @@
+{
+ "title": "The sprinkler",
+ "card": [
+  "THE GRASS IS",
+  "SHOOTING AT ME"
+ ],
+ "approved": true,
+ "date": "2027-01-01",
+ "yt_title": "Number 10 fitted a sprinkler to stop the fox. The fox had other ideas",
+ "caption": "turns out the sprinkler follows me. the man with the toast found out too",
+ "description": "Fig is a street fox who lives under the shed at Number 10. The lock on the bin failed, so now the lawn fights back. An original animated comedy series, new jobs every day.",
+ "hashtags": [
+  "fox",
+  "animation",
+  "funny",
+  "london",
+  "downingstreet"
+ ],
+ "room": "garden",
+ "highlight": [
+  "grass",
+  "shooting",
+  "mole",
+  "grudge",
+  "sprinkler",
+  "sleep",
+  "blink",
+  "wet",
+  "bin",
+  "lock",
+  "faster",
+  "water",
+  "not",
+  "clean",
+  "hate",
+  "bored",
+  "left",
+  "right",
+  "follows",
+  "target",
+  "steering",
+  "wheel",
+  "slippers",
+  "toast",
+  "midnight",
+  "garden",
+  "excuse",
+  "sorry",
+  "personal",
+  "ran",
+  "damp",
+  "free",
+  "bed",
+  "quiet",
+  "fence"
+ ],
+ "lines": [
+  {
+   "shot": "hook",
+   "who": "fig",
+   "text": "The grass is shooting at me.",
+   "gap": 0.4,
+   "fx": [
+    [
+     "hiss",
+     0.0
+    ]
+   ]
+  },
+  {
+   "shot": "hook",
+   "who": "fig",
+   "text": "It came up out of the lawn. Like a mole with a grudge.",
+   "gap": 0.3
+  },
+  {
+   "shot": "hook",
+   "who": "fig",
+   "text": "It is called a sprinkler. I asked around.",
+   "gap": 0.4
+  },
+  {
+   "shot": "look",
+   "who": "fig",
+   "text": "It does not sleep. It does not blink.",
+   "gap": 0.3,
+   "hush": true
+  },
+  {
+   "shot": "look",
+   "who": "fig",
+   "text": "It only wants one thing. Me. Wet.",
+   "gap": 0.5,
+   "hush": true
+  },
+  {
+   "shot": "goal",
+   "who": "fig",
+   "text": "The bin is over there. The lock is back. One problem at a time.",
+   "gap": 0.4
+  },
+  {
+   "shot": "run",
+   "who": "fig",
+   "text": "Plan A. I am faster than water.",
+   "gap": 1.6,
+   "fx": [
+    [
+     "hiss",
+     2.3
+    ]
+   ]
+  },
+  {
+   "shot": "soaked",
+   "who": "fig",
+   "text": "I am not faster than water.",
+   "gap": 0.3
+  },
+  {
+   "shot": "soaked",
+   "who": "fig",
+   "text": "I am, however, clean. I hate it.",
+   "gap": 0.5
+  },
+  {
+   "shot": "wait",
+   "who": "fig",
+   "text": "Plan B. I wait for it to get bored.",
+   "gap": 1.0,
+   "hush": true
+  },
+  {
+   "shot": "wait",
+   "who": "fig",
+   "text": "It does not get bored.",
+   "gap": 0.5,
+   "hush": true
+  },
+  {
+   "shot": "testl",
+   "who": "fig",
+   "text": "Hang on. Left.",
+   "gap": 0.6,
+   "fx": [
+    [
+     "pop",
+     0.9
+    ]
+   ]
+  },
+  {
+   "shot": "testr",
+   "who": "fig",
+   "text": "Right.",
+   "gap": 0.7,
+   "fx": [
+    [
+     "pop",
+     0.3
+    ]
+   ]
+  },
+  {
+   "shot": "follow",
+   "who": "fig",
+   "text": "It follows me. It has to follow me.",
+   "gap": 0.4
+  },
+  {
+   "shot": "idea",
+   "who": "fig",
+   "text": "Then I am not the target. I am the steering wheel.",
+   "gap": 0.5
+  },
+  {
+   "shot": "toast",
+   "who": "fig",
+   "text": "And here comes the man in slippers. With toast.",
+   "gap": 0.3,
+   "hush": true
+  },
+  {
+   "shot": "toast",
+   "who": "fig",
+   "text": "Midnight toast. On a plate. In my garden.",
+   "gap": 0.4,
+   "hush": true
+  },
+  {
+   "shot": "lure",
+   "who": "fig",
+   "text": "Excuse me. Coming through.",
+   "gap": 0.9,
+   "fx": [
+    [
+     "hiss",
+     1.5
+    ]
+   ]
+  },
+  {
+   "shot": "splash",
+   "who": "fig",
+   "text": "Sorry. It follows me. Nothing personal.",
+   "gap": 0.4,
+   "fx": [
+    [
+     "hiss",
+     0.0
+    ],
+    [
+     "hiss",
+     1.3
+    ]
+   ]
+  },
+  {
+   "shot": "flee",
+   "who": "fig",
+   "text": "He ran. He left the toast. They always leave the toast.",
+   "gap": 0.4,
+   "fx": [
+    [
+     "thud",
+     0.5
+    ]
+   ]
+  },
+  {
+   "shot": "prize",
+   "who": "fig",
+   "text": "Slightly damp. Completely free.",
+   "gap": 0.4
+  },
+  {
+   "shot": "bed",
+   "who": "fig",
+   "text": "And look. It has gone back to bed.",
+   "gap": 0.5
+  },
+  {
+   "shot": "quiet",
+   "who": "fig",
+   "text": "Dinner under the shed, then. Nice and quiet.",
+   "gap": 0.7,
+   "hush": true
+  },
+  {
+   "shot": "robin",
+   "who": "fig",
+   "text": "Who is that? That is my fence.",
+   "gap": 1.3,
+   "hush": true,
+   "fx": [
+    [
+     "chirp",
+     -0.5
+    ],
+    [
+     "chirp",
+     -0.3
+    ],
+    [
+     "chirp",
+     2.6
+    ],
+    [
+     "chirp",
+     2.8
+    ]
+   ]
+  }
+ ]
+}

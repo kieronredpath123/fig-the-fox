@@ -32,9 +32,12 @@ home, the palace job) is in `docs/series-plan.md`.
 - `episodes/<id>/script.json`: `date` (first day it may go out), lines (`shot`, `who`, `text`, `gap`, `fx`, `hush`, `take`), hook card, caption.
 - `episodes/<id>/shots.js`: one function per shot id; `night` lists the shots lit as night.
 - `engine/stage.js`: Fig (`Fg`), the officer (`Cop`), the man in slippers (`Man`: hooded dressing gown, only ever seen from behind, nobody in particular), people,
-  props (bin, padlock, rubbish bag, sausage string `links`, sprinkler, barbecue, drumstick), sets (`door10` = the front door, `garden`).
+  props (bin, padlock, rubbish bag, sausage string `links`, sprinkler and its `water.jet`, plate and toast, robin, barbecue, drumstick), sets (`door10` = the front door, `garden`).
 - Story so far, keep it true in later episodes: since episode 2 the bin has a hasp (`bin.hasp(1)`) and its padlock was left lying on the grass in front of the bin;
-  a pop-up sprinkler came up in the lawn near the shed at the end of episode 2 (episode 3 is the sprinkler).
+  a pop-up sprinkler came up in the lawn in front of the shed at the end of episode 2. Episode 3: the bin is locked again (padlock back on the hasp), the sprinkler follows
+  Fig and soaked the man, who dropped his plate on the lawn by the bin; the sprinkler went back down; a robin landed on the fence (episode 4 is the robin).
+- Kieron gave standing approval on 1 Jan 2027: Fig episodes go out without waiting for his yes, one public at about 12:30 and one at 19:00 UK every day. Still run every check
+  below and send him the video and its thumbnail. Upload both at about 08:45 UK with `youtube_at` (UTC) set.
 - `engine/voices.py <id>` records new lines with Chatterbox Turbo from `engine/voices/fig.flac` (a made-up British voice, not a real person);
   commit the recordings. `engine/sound.py <id>` mixes and sets the timing. `engine/render.js <id>` renders; `... stills 1,5,20` for check frames
   (`W=540` for bigger ones).

@@ -103,7 +103,17 @@ const bag=mk(g=>{const m=M(0x2a2c33,.35);add(g,sph,m,0,.3,0,.3,.3,.28);add(g,sph
 const links=mk(g=>{g.s=[];for(let i=0;i<4;i++){const q=G(g);sausage.children.forEach(c=>q.add(c.clone()));g.s.push(q)}});
 links.pose=d=>links.s.forEach((q,i)=>{const s=i<2?-1:1,k=i==0||i==3?1:0;if(d){q.position.set(s*.1+.07,-.3-k*.5,0);q.rotation.set(0,0,1.57)}else{q.position.set(s*(.25+k*.5),0,i%2?.04:-.04);q.rotation.set(0,i%2?.16:-.16,0)}});
 // pop-up lawn sprinkler: y=0 is fully up, y=-.34 is down in the grass
-const sprinkler=mk(g=>{add(g,cyl,M(0x23252c,.4),0,.12,0,.06,.24,.06);add(g,cyl,M(0xe2a93b,.25),0,.27,0,.08,.06,.08);add(g,cyl,M(0x23252c,.4),0,.31,0,.03,.03,.03)});
+const sprinkler=mk(g=>{add(g,cyl,M(0x23252c,.4),0,.12,0,.06,.24,.06);add(g,cyl,M(0xe2a93b,.25),0,.27,0,.08,.06,.08);add(g,cyl,M(0x23252c,.4),0,.31,0,.03,.03,.03);const nz=add(g,cyl,M(0xe2a93b,.25),0,.28,.09,.025,.1,.025);nz.rotation.x=1.2});
+// the sprinkler's water: water.jet(t,[from],[to],h) draws an arc of drops flying from one point to another, h = how high the arc goes. Its nozzle points along +z: turn it with rotation.y
+const water=mk(g=>{const m=new T.MeshStandardMaterial({color:0xcfeaff,emissive:0x7fc4ff,emissiveIntensity:.6,transparent:true,opacity:.85,roughness:.2});g.d=[];for(let i=0;i<80;i++){const q=add(g,sph,m,0,0,0,.035);q.castShadow=q.receiveShadow=false;g.d.push(q)}});
+water.jet=(t,a,b,h=.9)=>{water.visible=true;water.position.set(0,0,0);water.rotation.set(0,0,0);water.scale.setScalar(1);water.d.forEach((q,i)=>{const r1=Math.sin(i*12.9898)*43758.5453%1,r2=Math.sin(i*78.233)*12345.678%1,p=((i/80+t*1.4)%1+1)%1,sp=.04+.2*p;
+ q.position.set(a[0]+(b[0]-a[0])*p+r1*sp,a[1]+(b[1]-a[1])*p+h*4*p*(1-p)+r2*sp,a[2]+(b[2]-a[2])*p+r1*r2*sp*2);q.scale.setScalar(.03+.02*Math.abs(r1))})};
+// a plate with a slice of toast on it (plate.toast), and a loose slice of toast; both lie flat on what they are put on
+const slice=g=>{add(g,rbox(.24,.04,.22,.015),0xd9a35c,0,.03,0);add(g,rbox(.18,.01,.16,.004),0xf3d28a,0,.052,0)};
+const plate=mk(g=>{add(g,cyl,M(0xf4f4f0,.25),0,.012,0,.23,.024,.23);g.toast=G(g,0,.02,0);slice(g.toast)});const toast=mk(slice);
+// a robin: stands on its feet at the origin, looking along +z
+const robin=mk(g=>{const br=0x7a5a3c;add(g,sph,br,0,.19,0,.12,.11,.13);add(g,sph,0xe8552e,0,.19,.06,.095,.09,.09);add(g,sph,br,0,.31,.05,.08);add(g,sph,0xe8552e,0,.29,.09,.06,.05,.05);const bk=add(g,new T.ConeGeometry(.02,.06,8),0x2a2320,0,.31,.15);bk.rotation.x=1.57;
+ for(const s of[-1,1]){add(g,sph,M(0x111111,.2),s*.04,.33,.11,.014).castShadow=false;add(g,cyl,0x2a2320,s*.035,.045,0,.008,.09,.008)}const tl=add(g,rbox(.07,.015,.14,.006),br,0,.2,-.16);tl.rotation.x=.5});
 // the man in slippers: hooded dressing gown, pyjamas. The hood covers his whole head and shots only see his back: he is nobody in particular.
 const Man=person({skin:0xe0b090,top:0x7a2338,leg:0x9db7d9,hair:0x6a6a70,shoe:0xb08a5a,sleeve:0x7a2338,fore:0x7a2338,plain:1});
 add(Man.g,cyl,0x7a2338,0,1.3,0,.45,.95,.37);add(Man.head,sph,0x7a2338,0,.04,-.02,.53,.57,.53);add(Man.g,cyl,0x4f1524,0,1.62,0,.46,.1,.38);
@@ -152,11 +162,11 @@ const door10=mk(g=>{const bricks=text(1400,900,(x,w,h)=>{x.fillStyle='#2b2728';x
  g.win=new T.MeshBasicMaterial({color:0xbfe3f5});for(const s of[-1,1]){add(g,rbox(1.9,3.2,.1,.03),0xf2efe8,s*3.9,3.6,-2.55);add(g,new T.PlaneGeometry(1.65,2.95),g.win,s*3.9,3.6,-2.49).castShadow=false;add(g,rbox(1.65,.07,.04,.01),0xf2efe8,s*3.9,3.6,-2.47);add(g,rbox(.06,2.95,.04,.01),0xf2efe8,s*3.9,3.6,-2.47)}});
 door10.night=n=>{door10.lantern.emissiveIntensity=n?2.2:.2;door10.win.color.set(n?0xffd98a:0xbfe3f5);door10.fan.color.set(n?0xffe2a0:0xdfeef5)};
 const lamp10=new T.PointLight(0xffd9a0,0,12,1.2);lamp10.position.set(0,4.6,-1.0);S.add(lamp10);
-const all=[Fg.g,Cop.g,Man.g,drum,sausage,links,padlock,bag,sprinkler,bbq,bin,garden,door10];
+const all=[Fg.g,Cop.g,Man.g,drum,sausage,links,padlock,bag,sprinkler,water,plate,toast,robin,bbq,bin,garden,door10];
 const put=(o,x,y,z,r=0,s=1)=>{o.visible=true;if(o.k)o.k.rotation.x=0;o.rotation.order='XYZ';o.position.set(x,y,z);o.rotation.set(0,r,0);o.scale.setScalar(s)};
 export const view={wide:0};const look=(p,q,f=35)=>{cam.fov=f+view.wide;cam.position.set(...p);cam.lookAt(...q);cam.updateProjectionMatrix();sun.target.position.set(q[0],q[1]*.5,0)};
 const mix=(a,b,t)=>a.map((v,i)=>lerp(v,b[i],t));
 const dolly=(p,p1,q,q1,u,f)=>look(mix(p,p1,ez(u)),mix(q,q1,ez(u)),f);
 const line=(x,a,b,c)=>{x.font=`800 ${c??60}px ${F}`;x.fillText(a,60,b)};
-export const kit={NEW,drum,Man,padlock,bag,links,sprinkler,Cop,door10,lamp10,Fg,fox,person,sausage,bbq,bin,garden,flood,sun,hemi,talk:()=>0,T,S,M,G,add,sph,cyl,cap,rbox,text,mk,all,F,cl,ez,pop,lerp,mix,put,look,dolly,line};
+export const kit={NEW,drum,Man,padlock,bag,links,sprinkler,water,plate,toast,robin,Cop,door10,lamp10,Fg,fox,person,sausage,bbq,bin,garden,flood,sun,hemi,talk:()=>0,T,S,M,G,add,sph,cyl,cap,rbox,text,mk,all,F,cl,ez,pop,lerp,mix,put,look,dolly,line};
 export {R,S,cam,hemi,sun};

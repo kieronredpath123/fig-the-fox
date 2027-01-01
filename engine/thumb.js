@@ -9,7 +9,7 @@ server.listen(0, async () => {
   page.on('pageerror', e => { console.error(e.message); process.exit(1) });
   await page.goto(`http://localhost:${server.address().port}/engine/index.html?ep=${ep}`); await page.waitForFunction('window.ready');
   const data = await page.evaluate(([at, a, b]) => {
-    const c = document.getElementById('o'), x = c.getContext('2d'), s = x.strokeText, f = x.fillText; x.strokeText = x.fillText = () => {}; draw(at); x.strokeText = s; x.fillText = f;
+    const c = document.getElementById('o'), x = c.getContext('2d'), s = x.strokeText, f = x.fillText; const rr = x.roundRect; x.strokeText = x.fillText = x.roundRect = () => {}; draw(at); x.strokeText = s; x.fillText = f; x.roundRect = rr;
     const g = x.createLinearGradient(0, 1250, 0, 1920); g.addColorStop(0, 'rgba(15,17,28,0)'); g.addColorStop(1, 'rgba(15,17,28,.8)'); x.fillStyle = g; x.fillRect(0, 1250, 1080, 670);
     x.lineJoin = 'round'; x.textAlign = 'center';
     const T = (t, Y, sz, col, lw) => { x.font = `900 ${sz}px Inter`; const k = Math.min(1, 980 / x.measureText(t).width); x.font = `900 ${sz * k}px Inter`; x.strokeStyle = '#14161f'; x.lineWidth = lw; x.strokeText(t, 540, Y); x.fillStyle = col; x.fillText(t, 540, Y) };
