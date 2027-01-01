@@ -19,5 +19,17 @@
    "youtube": "https://www.youtube.com/watch?v=tPQymSGzZsU"
   },
   "errors": {}
+ },
+ "003-the-sprinkler": {
+  "at": "2027-01-01T12:32:31+00:00",
+  "status": "posted",
+  "platforms": [
+   "youtube"
+  ],
+  "request_id": "6badaade5ca34e5e94ded3e60a92623f",
+  "urls": {
+   "youtube": "Scheduled on YouTube for 2027-01-01T19:00:00Z (private until then): https://www.youtube.com/watch?v=2xRmaIVJ2ck"
+  },
+  "errors": {}
  }
 }
