@@ -1,0 +1,250 @@
+{
+ "title": "The guard dog",
+ "card": [
+  "A GUARD DOG",
+  "IN MY GARDEN"
+ ],
+ "approved": true,
+ "date": "2027-01-03",
+ "slot": "19:00",
+ "yt_title": "Number 10 got a guard dog to stop the fox. The fox ate the guard dog's dinner",
+ "caption": "he is the size of the bin. he guards nothing. lovely lad. ate his tea",
+ "description": "Fig is a street fox who lives under the shed at Number 10. Tonight there is a very large guard dog asleep in front of the bin, and one tennis ball on the lawn. An original animated comedy series, new jobs every day.",
+ "hashtags": [
+  "fox",
+  "animation",
+  "funny",
+  "london",
+  "downingstreet"
+ ],
+ "room": "garden",
+ "highlight": [
+  "garden",
+  "size",
+  "asleep",
+  "front",
+  "course",
+  "robin",
+  "come",
+  "down",
+  "lookout",
+  "plan",
+  "round",
+  "quietly",
+  "foxes",
+  "silent",
+  "whole",
+  "thing",
+  "stepped",
+  "tennis",
+  "ball",
+  "awake",
+  "standing",
+  "looking",
+  "ends",
+  "bins",
+  "hang",
+  "tail",
+  "going",
+  "kick",
+  "gone",
+  "after",
+  "brought",
+  "back",
+  "wants",
+  "again"
+ ],
+ "lines": [
+  {
+   "shot": "hook",
+   "who": "fig",
+   "text": "There is a dog in my garden.",
+   "gap": 0.3
+  },
+  {
+   "shot": "hook",
+   "who": "fig",
+   "text": "He is the size of the bin.",
+   "gap": 0.55
+  },
+  {
+   "shot": "hook",
+   "who": "fig",
+   "text": "He is asleep in front of the bin. Of course he is.",
+   "gap": 0.5
+  },
+  {
+   "shot": "robin",
+   "who": "fig",
+   "text": "The robin will not come down. Some lookout.",
+   "gap": 0.5
+  },
+  {
+   "shot": "creep",
+   "who": "fig",
+   "text": "The plan. I go round him. Quietly.",
+   "gap": 0.3,
+   "hush": true
+  },
+  {
+   "shot": "creep",
+   "who": "fig",
+   "text": "A fox is silent. It is our whole thing.",
+   "gap": 0.7,
+   "hush": true,
+   "fx": [
+    [
+     "chirp",
+     2.9
+    ]
+   ]
+  },
+  {
+   "shot": "ball",
+   "who": "fig",
+   "text": "I have stepped on a tennis ball.",
+   "gap": 0.5,
+   "hush": true
+  },
+  {
+   "shot": "awake",
+   "who": "fig",
+   "text": "He is awake.",
+   "gap": 0.65,
+   "hush": true
+  },
+  {
+   "shot": "awake",
+   "who": "fig",
+   "text": "He is standing up. There is a lot of him.",
+   "gap": 0.5,
+   "hush": true
+  },
+  {
+   "shot": "stare",
+   "who": "fig",
+   "text": "He is looking at me. I am looking at him.",
+   "gap": 0.3,
+   "hush": true
+  },
+  {
+   "shot": "stare",
+   "who": "fig",
+   "text": "This is how it ends. By the bins.",
+   "gap": 0.6,
+   "hush": true
+  },
+  {
+   "shot": "wag",
+   "who": "fig",
+   "text": "Hang on. His tail is going.",
+   "gap": 0.55
+  },
+  {
+   "shot": "wag",
+   "who": "fig",
+   "text": "He is not looking at me. He is looking at the ball.",
+   "gap": 0.5
+  },
+  {
+   "shot": "kick",
+   "who": "fig",
+   "text": "So I kick the ball.",
+   "gap": 0.9,
+   "fx": [
+    [
+     "pop",
+     0.9
+    ]
+   ]
+  },
+  {
+   "shot": "fetch",
+   "who": "fig",
+   "text": "He has gone after it. The whole dog.",
+   "gap": 0.4,
+   "fx": [
+    [
+     "thud",
+     0.3
+    ],
+    [
+     "thud",
+     0.7
+    ],
+    [
+     "thud",
+     1.1
+    ]
+   ]
+  },
+  {
+   "shot": "back",
+   "who": "fig",
+   "text": "And he has brought it back. Wet.",
+   "gap": 0.3
+  },
+  {
+   "shot": "back",
+   "who": "fig",
+   "text": "He wants it again. He does not want me at all.",
+   "gap": 0.5
+  },
+  {
+   "shot": "bowl",
+   "who": "fig",
+   "text": "Which leaves his dinner. Unguarded.",
+   "gap": 0.75
+  },
+  {
+   "shot": "eat",
+   "who": "fig",
+   "text": "Kick. Eat. Kick. Eat.",
+   "gap": 0.4,
+   "fx": [
+    [
+     "pop",
+     0.1
+    ],
+    [
+     "pop",
+     1.2
+    ]
+   ]
+  },
+  {
+   "shot": "eat",
+   "who": "fig",
+   "text": "Dog food is fine. I have had worse from that bin.",
+   "gap": 0.5
+  },
+  {
+   "shot": "some",
+   "who": "fig",
+   "text": "Some guard dog. Lovely lad. Guards nothing.",
+   "gap": 0.75,
+   "take": 2
+  },
+  {
+   "shot": "door",
+   "who": "fig",
+   "text": "Hang on. Where is he going?",
+   "gap": 0.3,
+   "hush": true
+  },
+  {
+   "shot": "door",
+   "who": "fig",
+   "text": "There is a little door in the big door.",
+   "gap": 0.4,
+   "hush": true
+  },
+  {
+   "shot": "fit",
+   "who": "fig",
+   "text": "He does not fit. I would.",
+   "gap": 1.2,
+   "hush": true
+  }
+ ]
+}

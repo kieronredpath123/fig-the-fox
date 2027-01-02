@@ -126,6 +126,39 @@ const loose=[0,1,2].map(()=>mk(g=>sausage.children.forEach(c=>g.add(c.clone())))
 const bunting=mk(g=>{add(g,rbox(19,.025,.025,.01),0xf4f4f0,0,3.0,-2.6);const tri=new T.ConeGeometry(.16,.34,3);for(let i=0;i<40;i++){const f=add(g,tri,[0xe8552e,0xf7d038,0x4aa3df,0xf4f4f0][i%4],-9.2+i*.47,2.8,-2.6,1,1,.12);f.rotation.z=Math.PI}});
 // the tennis ball launcher that arrives at the end of episode 5: a box on wheels with a tube, pointing along +z; launcher.ball is the ball in its mouth
 const launcher=mk(g=>{const c=0x2f6fb0;add(g,rbox(.8,.6,1.0,.06),c,0,.5,0);for(const x of[-.42,.42])for(const z of[-.3,.3])add(g,cyl,M(0x23252c,.4),x,.18,z,.18,.1,.18).rotation.z=1.57;const tb=add(g,cyl,M(0x23252c,.4),0,.95,.35,.16,.8,.16);tb.rotation.x=1.1;g.ball=add(g,sph,0xd8f03a,0,1.13,.72,.13);add(g,sph,M(0xe8552e,.3),.25,.82,-.2,.05)});
+// ---------- added for episodes 6 and 7
+// twelve tennis balls: a ball lying on the grass has y=.13
+const balls=[...Array(12)].map(()=>mk(g=>add(g,sph,0xd8f03a,0,0,0,.13)));
+// the kennel that arrives at the end of episode 6: doorway faces +z. kennel.eyes = two eyes in the dark inside
+const kennel=mk(g=>{const w=0x9a5a3a;add(g,rbox(2.0,1.5,2.0,.05),w,0,.75,0);for(const s of[-1,1]){const r=add(g,rbox(1.45,.12,2.3,.03),0x4a4f63,s*.55,1.85,0);r.rotation.z=-s*.7}
+ const gb=add(g,new T.ConeGeometry(1.42,.95,4),w,0,1.95,0,1,1,.7);gb.rotation.y=.785;
+ const dk=new T.MeshBasicMaterial({color:0x0c0c12});add(g,rbox(1.1,1.15,.06,.02),dk,0,.58,1.0).castShadow=false;add(g,cyl,dk,0,1.12,1.0,.55,.06,.55).rotation.x=1.57;
+ g.eyes=G(g,0,.75,1.04);const em=new T.MeshBasicMaterial({color:0xfff2b0});for(const x of[-.2,.2]){add(g.eyes,sph,em,x,0,0,.085).castShadow=false;add(g.eyes,sph,dk,x,0,.06,.04).castShadow=false}});
+// a steel dog bowl, rim at y=.2; bowl.food is the dinner in it (scale its y down as it is eaten)
+const bowl=mk(g=>{const st=M(0xc4ccd4,.2);add(g,cyl,st,0,.1,0,.42,.2,.42);add(g,cyl,M(0x8d939b,.3),0,.2,0,.36,.02,.36);g.food=G(g,0,.2,0);add(g.food,sph,0x7a4a2c,0,0,0,.33,.16,.33)});
+// the guard dog: a very large, soft, cream dog with a red collar. Stands at the origin looking along +z, about as tall as the bin.
+// Dog.set(t,{lie, sleep, wag, tongue, nod, turn}): lie 1 = lying down on his front, sleep 1 = eyes shut
+const Dog=(()=>{const g=G(),b=G(g),FUR=0xe2c79c,PATCH=0x9a6a44,c={g,b};
+ add(b,cap(.58,1.0),FUR,0,1.2,0).rotation.x=1.57;add(b,sph,0xfbf1e2,0,1.02,.55,.42,.4,.4);add(b,sph,PATCH,.25,1.55,-.3,.4,.25,.45);
+ c.legs=[];for(const x of[-.4,.4])for(const z of[-.6,.6]){const l=G(b,x,0,z);add(l,cap(.17,.55),FUR,0,.5,0);add(l,sph,0xfbf1e2,0,.1,.08,.21,.12,.27);c.legs.push(l)}
+ c.paws=[-.42,.42].map(x=>add(b,sph,0xfbf1e2,x,.72,1.05,.2,.12,.32));
+ c.tail=G(b,0,1.55,-1.02);add(c.tail,cap(.09,.34),FUR,0,.2,-.06).rotation.x=-.4;
+ const h=c.head=G(b,0,1.72,.98);add(h,sph,FUR,0,0,0,.56,.5,.5);add(h,sph,0xfbf1e2,0,-.16,.4,.34,.26,.3);for(const s of[-1,1])add(h,sph,0xfbf1e2,s*.2,-.27,.36,.2,.2,.22);
+ add(h,sph,M(0x18141a,.25),0,-.03,.68,.11,.08,.07);c.tongue=add(h,sph,0xf08a9a,0,-.42,.5,.1,.16,.06);
+ for(const s of[-1,1]){const e=add(h,sph,PATCH,s*.5,.08,-.02,.13,.34,.24);e.rotation.z=s*.25}
+ c.eyes=[-1,1].map(s=>{const e=G(h,s*.22,.12,.42);add(e,sph,0xfff3dc,0,0,0,.1).castShadow=false;add(e,sph,M(0x2a1a12,.25),0,-.01,.06,.065).castShadow=false;add(e,sph,new T.MeshBasicMaterial({color:0xffffff}),-.03,.03,.11,.02).castShadow=false;
+  const lid=add(h,sph,FUR,s*.22,.13,.43,.115,.11,.1);const br=add(h,cap(.02,.1),PATCH,s*.22,.27,.45);br.rotation.z=1.57+s*.25;return{lid}});
+ const col=add(b,new T.TorusGeometry(.5,.07,10,30),0xc8332e,0,1.5,.62);col.rotation.x=.5;add(b,sph,M(0xf2c84b,.2),0,1.06,.93,.08,.09,.03);
+ c.set=(t,o={})=>{const{lie=0,sleep=0,wag=0,tongue=0,nod=0,turn=0,tilt=0}=o;b.position.y=-.62*lie;c.legs.forEach(l=>l.visible=lie<.5);c.paws.forEach(q=>{q.visible=lie>=.5;q.position.y=.72});
+  h.rotation.set(nod+(sleep?.3:0),turn,tilt);h.position.set(0,1.72-(sleep?.12:0)+Math.sin(t*1.6)*.012,.98);b.scale.set(1+Math.sin(t*1.6)*.012,1+Math.sin(t*1.6)*.012,1);
+  c.eyes.forEach(e=>e.lid.visible=!!sleep);c.tongue.visible=!!tongue;c.tail.rotation.z=wag*.9*Math.sin(t*18);c.tail.rotation.x=wag?.3:-.5};
+ c.at=(x,y,z,r=0,s=1)=>{g.visible=true;g.position.set(x,y,z);g.rotation.set(0,r,0);g.scale.setScalar(s)};return c})();
+// the back of the house, across the lawn from the fence: put(backwall,0,0,6.5,3.14) so its face looks at the garden. A black door with a small flap in it
+// (backwall.flap.rotation.x swings it, hinged at its top edge), a step, two windows (lit at night by the shot: backwall.win.color)
+const backwall=mk(g=>{add(g,rbox(22,13,.4,.02),0x4a4340,0,6.5,-.2);for(let i=0;i<9;i++)add(g,rbox(22,.03,.02,.01),0x3d3734,0,.7+i*.75,.01).castShadow=false;
+ add(g,rbox(1.9,3.3,.12,.03),0xf5efe4,0,1.65,.02);add(g,rbox(1.5,3.0,.1,.03),M(0x15161c,.2),0,1.55,.08);add(g,sph,M(0xe8b23a,.2),.55,1.6,.16,.06);add(g,rbox(2.6,.16,.9,.03),0xb9b4ab,0,.08,.45);
+ add(g,rbox(.62,.62,.03,.02),0x8d939b,0,.5,.13);g.flap=G(g,0,.76,.15);add(g.flap,rbox(.5,.5,.03,.02),M(0x2c2e36,.3),0,-.26,0);
+ g.win=new T.MeshBasicMaterial({color:0xbfe3f5});for(const x of[-3.2,3.2]){add(g,rbox(1.9,2.3,.1,.03),0xf5efe4,x,2.6,.03);add(g,new T.PlaneGeometry(1.6,2.0),g.win,x,2.6,.09).castShadow=false}});
 // ---------- sets
 // The back garden of number 14: fence along the back, the shed Fig lives under on the left, house backs and sky beyond.
 // garden.night(1) switches the sky, moon and windows; garden.lamp is the security light on the shed (lamp.on(1))
@@ -171,11 +204,11 @@ const door10=mk(g=>{const bricks=text(1400,900,(x,w,h)=>{x.fillStyle='#2b2728';x
  g.win=new T.MeshBasicMaterial({color:0xbfe3f5});for(const s of[-1,1]){add(g,rbox(1.9,3.2,.1,.03),0xf2efe8,s*3.9,3.6,-2.55);add(g,new T.PlaneGeometry(1.65,2.95),g.win,s*3.9,3.6,-2.49).castShadow=false;add(g,rbox(1.65,.07,.04,.01),0xf2efe8,s*3.9,3.6,-2.47);add(g,rbox(.06,2.95,.04,.01),0xf2efe8,s*3.9,3.6,-2.47)}});
 door10.night=n=>{door10.lantern.emissiveIntensity=n?2.2:.2;door10.win.color.set(n?0xffd98a:0xbfe3f5);door10.fan.color.set(n?0xffe2a0:0xdfeef5)};
 const lamp10=new T.PointLight(0xffd9a0,0,12,1.2);lamp10.position.set(0,4.6,-1.0);S.add(lamp10);
-const all=[Fg.g,Cop.g,Man.g,drum,sausage,links,padlock,bag,sprinkler,water,plate,toast,robin,...chairs,...loose,bunting,launcher,bbq,bin,garden,door10];
+const all=[Fg.g,Cop.g,Man.g,drum,sausage,links,padlock,bag,sprinkler,water,plate,toast,robin,...chairs,...loose,bunting,launcher,bbq,bin,garden,door10,...balls,kennel,bowl,Dog.g,backwall];
 const put=(o,x,y,z,r=0,s=1)=>{o.visible=true;if(o.k)o.k.rotation.x=0;o.rotation.order='XYZ';o.position.set(x,y,z);o.rotation.set(0,r,0);o.scale.setScalar(s)};
 export const view={wide:0};const look=(p,q,f=35)=>{cam.fov=f+view.wide;cam.position.set(...p);cam.lookAt(...q);cam.updateProjectionMatrix();sun.target.position.set(q[0],q[1]*.5,0)};
 const mix=(a,b,t)=>a.map((v,i)=>lerp(v,b[i],t));
 const dolly=(p,p1,q,q1,u,f)=>look(mix(p,p1,ez(u)),mix(q,q1,ez(u)),f);
 const line=(x,a,b,c)=>{x.font=`800 ${c??60}px ${F}`;x.fillText(a,60,b)};
-export const kit={NEW,drum,Man,padlock,bag,links,sprinkler,water,plate,toast,robin,chairs,loose,bunting,launcher,Cop,door10,lamp10,Fg,fox,person,sausage,bbq,bin,garden,flood,sun,hemi,talk:()=>0,T,S,M,G,add,sph,cyl,cap,rbox,text,mk,all,F,cl,ez,pop,lerp,mix,put,look,dolly,line};
+export const kit={NEW,balls,kennel,bowl,Dog,backwall,drum,Man,padlock,bag,links,sprinkler,water,plate,toast,robin,chairs,loose,bunting,launcher,Cop,door10,lamp10,Fg,fox,person,sausage,bbq,bin,garden,flood,sun,hemi,talk:()=>0,T,S,M,G,add,sph,cyl,cap,rbox,text,mk,all,F,cl,ez,pop,lerp,mix,put,look,dolly,line};
 export {R,S,cam,hemi,sun};

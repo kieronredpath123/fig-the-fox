@@ -1,0 +1,313 @@
+{
+ "title": "The ball launcher",
+ "card": [
+  "A MACHINE IS",
+  "AIMING AT ME"
+ ],
+ "approved": true,
+ "date": "2027-01-03",
+ "slot": "12:30",
+ "yt_title": "Number 10 bought a tennis ball launcher to stop the fox. It went badly for the fox",
+ "caption": "it throws balls for dogs. i am not a dog. i have checked. anyway i fetched eleven",
+ "description": "Fig is a street fox who lives under the shed at Number 10. Today a tennis ball launcher is guarding the bin, and Fig has a plan to make it run out. An original animated comedy series, new jobs every day.",
+ "hashtags": [
+  "fox",
+  "animation",
+  "funny",
+  "london",
+  "downingstreet"
+ ],
+ "room": "garden",
+ "highlight": [
+  "machine",
+  "garden",
+  "pointed",
+  "night",
+  "neither",
+  "blinked",
+  "robin",
+  "says",
+  "throws",
+  "tennis",
+  "balls",
+  "dogs",
+  "checked",
+  "watch",
+  "step",
+  "towards",
+  "fires",
+  "missed",
+  "very",
+  "fast",
+  "three",
+  "four",
+  "sport",
+  "commute",
+  "here",
+  "plan",
+  "cannot",
+  "many",
+  "dodge",
+  "until",
+  "runs",
+  "seven",
+  "eight",
+  "nine"
+ ],
+ "lines": [
+  {
+   "shot": "hook",
+   "who": "fig",
+   "text": "There is a machine in my garden.",
+   "gap": 0.3
+  },
+  {
+   "shot": "hook",
+   "who": "fig",
+   "text": "It pointed at me all night. Neither of us blinked.",
+   "gap": 0.5
+  },
+  {
+   "shot": "robin",
+   "who": "fig",
+   "text": "The robin says it throws tennis balls. For dogs.",
+   "gap": 0.3,
+   "fx": [
+    [
+     "chirp",
+     0.2
+    ],
+    [
+     "chirp",
+     0.35
+    ]
+   ]
+  },
+  {
+   "shot": "robin",
+   "who": "fig",
+   "text": "I am not a dog. I have checked.",
+   "gap": 0.5
+  },
+  {
+   "shot": "robin",
+   "who": "fig",
+   "text": "It is guarding the bin. From me. I am flattered.",
+   "gap": 0.5
+  },
+  {
+   "shot": "step",
+   "who": "fig",
+   "text": "Watch this. One step towards the bin.",
+   "gap": 0.4,
+   "hush": true
+  },
+  {
+   "shot": "fire",
+   "who": "fig",
+   "text": "It fires.",
+   "gap": 0.5,
+   "fx": [
+    [
+     "click",
+     0.0
+    ],
+    [
+     "pop",
+     0.15
+    ]
+   ]
+  },
+  {
+   "shot": "fire",
+   "who": "fig",
+   "text": "Missed. I am very fast.",
+   "gap": 0.5
+  },
+  {
+   "shot": "volley",
+   "who": "fig",
+   "text": "Two. Three. Four.",
+   "gap": 0.4,
+   "fx": [
+    [
+     "pop",
+     0.1
+    ],
+    [
+     "pop",
+     0.9
+    ],
+    [
+     "pop",
+     1.7
+    ]
+   ]
+  },
+  {
+   "shot": "volley",
+   "who": "fig",
+   "text": "This is not a sport. This is my commute.",
+   "gap": 0.5
+  },
+  {
+   "shot": "plan",
+   "who": "fig",
+   "text": "Here is the plan. It cannot have many balls.",
+   "gap": 0.3
+  },
+  {
+   "shot": "plan",
+   "who": "fig",
+   "text": "I dodge until it runs out.",
+   "gap": 0.5
+  },
+  {
+   "shot": "dance",
+   "who": "fig",
+   "text": "Seven. Eight. Nine.",
+   "gap": 0.4,
+   "fx": [
+    [
+     "pop",
+     0.1
+    ],
+    [
+     "pop",
+     0.9
+    ],
+    [
+     "pop",
+     1.7
+    ]
+   ]
+  },
+  {
+   "shot": "last",
+   "who": "fig",
+   "text": "Last one. Here it comes.",
+   "gap": 0.9,
+   "fx": [
+    [
+     "pop",
+     1.9
+    ]
+   ]
+  },
+  {
+   "shot": "catch",
+   "who": "fig",
+   "text": "I caught it.",
+   "gap": 0.3,
+   "hush": true
+  },
+  {
+   "shot": "catch",
+   "who": "fig",
+   "text": "Why did I catch it?",
+   "gap": 0.5,
+   "hush": true
+  },
+  {
+   "shot": "catch",
+   "who": "fig",
+   "text": "My tail is doing something. I did not ask it to.",
+   "gap": 0.5,
+   "hush": true
+  },
+  {
+   "shot": "bring",
+   "who": "fig",
+   "text": "And now I am bringing it back.",
+   "gap": 0.3
+  },
+  {
+   "shot": "bring",
+   "who": "fig",
+   "text": "Why am I bringing it back?",
+   "gap": 0.5
+  },
+  {
+   "shot": "load",
+   "who": "fig",
+   "text": "I have put it in the machine.",
+   "gap": 1.4,
+   "fx": [
+    [
+     "click",
+     1.6
+    ],
+    [
+     "pop",
+     2.2
+    ]
+   ]
+  },
+  {
+   "shot": "again",
+   "who": "fig",
+   "text": "It fires. I fetch. It fires. I fetch.",
+   "gap": 0.4,
+   "fx": [
+    [
+     "pop",
+     0.9
+    ],
+    [
+     "pop",
+     2.3
+    ]
+   ]
+  },
+  {
+   "shot": "tired",
+   "who": "fig",
+   "text": "I have reloaded my own trap eleven times.",
+   "gap": 0.4
+  },
+  {
+   "shot": "tired",
+   "who": "fig",
+   "text": "The robin is laughing. Robins cannot laugh. He has learned.",
+   "gap": 0.4,
+   "fx": [
+    [
+     "chirp",
+     0.3
+    ],
+    [
+     "chirp",
+     0.45
+    ],
+    [
+     "chirp",
+     0.6
+    ],
+    [
+     "chirp",
+     0.75
+    ]
+   ]
+  },
+  {
+   "shot": "rule",
+   "who": "fig",
+   "text": "New rule. Nobody speaks of this.",
+   "gap": 0.6
+  },
+  {
+   "shot": "kennel",
+   "who": "fig",
+   "text": "Hang on. Why is there a small house by the fence?",
+   "gap": 0.4,
+   "hush": true
+  },
+  {
+   "shot": "kennel",
+   "who": "fig",
+   "text": "It is breathing.",
+   "gap": 1.2,
+   "hush": true
+  }
+ ]
+}
