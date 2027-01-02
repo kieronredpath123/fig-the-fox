@@ -43,5 +43,17 @@
    "youtube": "Scheduled on YouTube for 2027-01-02T12:30:00Z (private until then): https://www.youtube.com/watch?v=CUlDIKaIxDI"
   },
   "errors": {}
+ },
+ "005-the-garden-party": {
+  "at": "2027-01-02T08:49:45+00:00",
+  "status": "posted",
+  "platforms": [
+   "youtube"
+  ],
+  "request_id": "fd2b913c477b4ad19ab76b7b950d236e",
+  "urls": {
+   "youtube": "Scheduled on YouTube for 2027-01-02T19:00:00Z (private until then): https://www.youtube.com/watch?v=XkUUgnhKyyw"
+  },
+  "errors": {}
  }
 }
