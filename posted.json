@@ -31,5 +31,17 @@
    "youtube": "Scheduled on YouTube for 2027-01-01T19:00:00Z (private until then): https://www.youtube.com/watch?v=2xRmaIVJ2ck"
   },
   "errors": {}
+ },
+ "004-the-robin": {
+  "at": "2027-01-02T08:48:05+00:00",
+  "status": "posted",
+  "platforms": [
+   "youtube"
+  ],
+  "request_id": "f012627133f14f1385745eaaf30b0c64",
+  "urls": {
+   "youtube": "Scheduled on YouTube for 2027-01-02T12:30:00Z (private until then): https://www.youtube.com/watch?v=CUlDIKaIxDI"
+  },
+  "errors": {}
  }
 }
